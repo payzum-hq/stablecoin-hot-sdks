@@ -29,7 +29,7 @@ WriteMakefile(
                 web  => 'https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot',
             },
             bugtracker => {
-                web => 'https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot/-/issues',
+                web => 'https://github.com/payzum-hq/stablecoin-hot-sdks/issues',
             },
         },
     },

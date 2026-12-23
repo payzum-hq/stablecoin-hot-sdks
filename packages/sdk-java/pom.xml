@@ -17,9 +17,9 @@
     </license>
   </licenses>
   <scm>
-    <url>https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot</url>
-    <connection>scm:git:https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot.git</connection>
-    <developerConnection>scm:git:https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot.git</developerConnection>
+    <url>https://github.com/payzum-hq/stablecoin-hot-sdks</url>
+    <connection>scm:git:https://github.com/payzum-hq/stablecoin-hot-sdks.git</connection>
+    <developerConnection>scm:git:https://github.com/payzum-hq/stablecoin-hot-sdks.git</developerConnection>
   </scm>
   <properties>
     <maven.compiler.release>17</maven.compiler.release>

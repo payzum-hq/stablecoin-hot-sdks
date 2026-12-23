@@ -51,12 +51,12 @@ publishing {
                     }
                 }
                 scm {
-                    url.set("https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot")
-                    connection.set("scm:git:https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot.git")
+                    url.set("https://github.com/payzum-hq/stablecoin-hot-sdks")
+                    connection.set("scm:git:https://github.com/payzum-hq/stablecoin-hot-sdks.git")
                 }
                 issueManagement {
                     system.set("GitLab")
-                    url.set("https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot/-/issues")
+                    url.set("https://github.com/payzum-hq/stablecoin-hot-sdks/issues")
                 }
             }
         }
