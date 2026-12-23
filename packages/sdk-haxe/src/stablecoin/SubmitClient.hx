@@ -7,7 +7,7 @@ import haxe.exceptions.ArgumentException;
 /**
 	Haxe SDK for submitting listings to https://stablecoin.hot.
 	Homepage: https://stablecoin.hot
-	Source: https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot
+	Source: https://github.com/payzum-hq/stablecoin-hot-sdks
 
 	On sys targets the request is synchronous and `timeoutMs` is applied to the
 	socket (verified on neko). The eval/interp runtime ignores socket timeouts,

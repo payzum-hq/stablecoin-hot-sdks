@@ -8,7 +8,7 @@ module StablecoinHotSubmit exposing
 {-| Elm SDK for submitting listings to <https://stablecoin.hot>.
 
 Token creation: <https://stablecoin.hot/developers/>
-Source: <https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot>
+Source: <https://github.com/payzum-hq/stablecoin-hot-sdks>
 
 The request runs in the browser, so TLS and proxies are handled by the browser.
 Never embed a private token in a public web page; use this from trusted

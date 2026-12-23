@@ -4,14 +4,14 @@ Julia SDK for submitting listings to [stablecoin.hot](https://stablecoin.hot) us
 an API token created at https://stablecoin.hot/developers/.
 
 - Homepage: https://stablecoin.hot
-- Source: https://github.com/payzum-hq/stablecoin-hot-sdks · https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot
+- Source: https://github.com/payzum-hq/stablecoin-hot-sdks
 - Julia General Registry: https://juliahub.com/ui/Packages/General/StablecoinHotSubmit
 
 ## Install
 
 ```julia
 using Pkg
-Pkg.add(url = "https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot.git", subdir = "packages/sdk-julia")
+Pkg.add(url = "https://github.com/payzum-hq/stablecoin-hot-sdks.git", subdir = "packages/sdk-julia")
 # after registry publication: Pkg.add("StablecoinHotSubmit")
 ```
 

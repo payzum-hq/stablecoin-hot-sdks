@@ -6,7 +6,6 @@ the web form.
 
 - Homepage: https://stablecoin.hot
 - Developer portal (Google sign-in + API tokens): https://stablecoin.hot/developers/
-- Source mirror: https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot
 
 ## How it works
 

@@ -25,8 +25,8 @@ WriteMakefile(
             homepage   => 'https://stablecoin.hot',
             repository => {
                 type => 'git',
-                url  => 'https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot.git',
-                web  => 'https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot',
+                url  => 'https://github.com/payzum-hq/stablecoin-hot-sdks.git',
+                web  => 'https://github.com/payzum-hq/stablecoin-hot-sdks',
             },
             bugtracker => {
                 web => 'https://github.com/payzum-hq/stablecoin-hot-sdks/issues',

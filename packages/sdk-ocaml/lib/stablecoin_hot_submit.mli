@@ -1,7 +1,7 @@
 (** OCaml SDK for submitting listings to {{:https://stablecoin.hot} stablecoin.hot}.
 
     Create an API token at {{:https://stablecoin.hot/developers/} stablecoin.hot/developers}.
-    Source: {{:https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot} GitLab}. *)
+    Source: {{:https://github.com/payzum-hq/stablecoin-hot-sdks} GitHub}. *)
 
 type client = private {
   token : string;

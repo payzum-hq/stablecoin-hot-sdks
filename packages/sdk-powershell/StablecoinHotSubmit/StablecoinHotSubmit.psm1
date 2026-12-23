@@ -1,6 +1,6 @@
 # stablecoin.hot submit SDK for PowerShell.
 # Homepage: https://stablecoin.hot
-# Source: https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot
+# Source: https://github.com/payzum-hq/stablecoin-hot-sdks
 
 Set-StrictMode -Version Latest
 

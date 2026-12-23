@@ -4,7 +4,7 @@ Go SDK for submitting listings to [stablecoin.hot](https://stablecoin.hot) with
 an API token. No browser or Turnstile required.
 
 - Homepage: https://stablecoin.hot
-- Source: https://github.com/payzum-hq/stablecoin-hot-sdks · https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot
+- Source: https://github.com/payzum-hq/stablecoin-hot-sdks
 - Token portal: https://stablecoin.hot/developers/
 
 ## Install

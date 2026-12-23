@@ -6,7 +6,7 @@
   :license {:name "MIT"
             :url "https://opensource.org/licenses/MIT"}
   :scm {:name "git"
-        :url "https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot"}
+        :url "https://github.com/payzum-hq/stablecoin-hot-sdks"}
   :dependencies [[org.clojure/clojure "1.11.3"]
                  [org.clojure/data.json "2.5.0"]]
   :source-paths ["src"]

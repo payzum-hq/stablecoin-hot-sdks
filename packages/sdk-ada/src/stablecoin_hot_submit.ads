@@ -4,7 +4,7 @@ package Stablecoin_Hot_Submit is
 
    --  Ada SDK for submitting listings to https://stablecoin.hot.
    --  Homepage: https://stablecoin.hot
-   --  Source: https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot
+   --  Source: https://github.com/payzum-hq/stablecoin-hot-sdks
    --
    --  HTTPS transport uses the system curl executable (certificate
    --  verification on, redirects off, honours the usual *_proxy variables).

@@ -2,7 +2,7 @@
 -- | Haskell SDK for submitting listings to <https://stablecoin.hot>.
 --
 -- Token creation: <https://stablecoin.hot/developers/>
--- Source: <https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot>
+-- Source: <https://github.com/payzum-hq/stablecoin-hot-sdks>
 module StablecoinHotSubmit
   ( SubmitClient
   , clientBaseUrl

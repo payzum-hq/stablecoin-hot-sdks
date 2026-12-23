@@ -33,7 +33,7 @@ public data class SubmitResult(
  * Kotlin/JVM client for `POST https://stablecoin.hot/api/v1/submit`.
  *
  * Homepage: https://stablecoin.hot
- * Source: https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot
+ * Source: https://github.com/payzum-hq/stablecoin-hot-sdks
  *
  * Uses the JDK [HttpClient]: TLS certificates are verified by the JVM trust store,
  * the system proxy selector is honoured and redirects are never followed.

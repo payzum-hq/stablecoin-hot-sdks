@@ -2,7 +2,7 @@
   "Clojure SDK for POST https://stablecoin.hot/api/v1/submit.
 
   Homepage: https://stablecoin.hot
-  Source: https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot"
+  Source: https://github.com/payzum-hq/stablecoin-hot-sdks"
   (:require [clojure.data.json :as json]
             [clojure.string :as str])
   (:import (java.io IOException)

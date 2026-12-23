@@ -3,7 +3,7 @@ defmodule StablecoinHotSubmit do
   Elixir SDK for submitting listings to https://stablecoin.hot with an API
   token created at https://stablecoin.hot/developers/.
 
-  Source: https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot
+  Source: https://github.com/payzum-hq/stablecoin-hot-sdks
   """
 
   defmodule SubmitResult do

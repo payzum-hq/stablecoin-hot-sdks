@@ -4,13 +4,13 @@ R SDK for submitting listings to [stablecoin.hot](https://stablecoin.hot) using 
 API token created at https://stablecoin.hot/developers/.
 
 - Homepage: https://stablecoin.hot
-- Source: https://github.com/payzum-hq/stablecoin-hot-sdks · https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot
+- Source: https://github.com/payzum-hq/stablecoin-hot-sdks
 - CRAN: https://cran.r-project.org/package=stablecoinhot
 
 ## Install
 
 ```r
-remotes::install_git("https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot.git",
+remotes::install_git("https://github.com/payzum-hq/stablecoin-hot-sdks.git",
                      subdir = "packages/sdk-r")
 # after CRAN publication: install.packages("stablecoinhot")
 ```

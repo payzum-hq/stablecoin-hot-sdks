@@ -4,7 +4,7 @@ Ada SDK for submitting listings to [stablecoin.hot](https://stablecoin.hot) usin
 an API token created at https://stablecoin.hot/developers/.
 
 - Homepage: https://stablecoin.hot
-- Source: https://github.com/payzum-hq/stablecoin-hot-sdks · https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot
+- Source: https://github.com/payzum-hq/stablecoin-hot-sdks
 - Alire: https://alire.ada.dev/crates/stablecoin_hot_submit.html
 
 ## Install
