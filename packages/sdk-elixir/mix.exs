@@ -11,7 +11,7 @@ defmodule StablecoinHotSubmit.MixProject do
       description:
         "Submit stablecoin businesses and products to the stablecoin.hot directory using an API token.",
       package: package(),
-      source_url: "https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot",
+      source_url: "https://github.com/payzum-hq/stablecoin-hot-sdks",
       homepage_url: "https://stablecoin.hot",
       docs: [main: "StablecoinHotSubmit"]
     ]
@@ -34,9 +34,9 @@ defmodule StablecoinHotSubmit.MixProject do
       files: ["lib", "mix.exs", "README.md", "LICENSE"],
       links: %{
         "Homepage" => "https://stablecoin.hot",
-        "GitLab" => "https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot",
+        "GitHub" => "https://github.com/payzum-hq/stablecoin-hot-sdks",
         "Source" =>
-          "https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot/-/tree/master/packages/sdk-elixir"
+          "https://github.com/payzum-hq/stablecoin-hot-sdks/tree/main/packages/sdk-elixir"
       }
     ]
   end

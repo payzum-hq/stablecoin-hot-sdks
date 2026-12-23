@@ -1,3 +1,3 @@
-module gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot/packages/sdk-go
+module github.com/payzum-hq/stablecoin-hot-sdks/packages/sdk-go
 
 go 1.21

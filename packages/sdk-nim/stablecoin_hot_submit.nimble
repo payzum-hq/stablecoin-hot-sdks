@@ -1,5 +1,5 @@
 # Homepage: https://stablecoin.hot
-# Source: https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot
+# Source: https://github.com/payzum-hq/stablecoin-hot-sdks
 # (Nimble has no homepage field; the "web" URL is set in the nim-lang/packages entry.)
 
 version       = "0.1.0"

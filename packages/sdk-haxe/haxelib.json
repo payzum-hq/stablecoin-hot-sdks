@@ -2,11 +2,11 @@
   "name": "stablecoin-hot-submit",
   "license": "MIT",
   "tags": ["stablecoin", "directory", "payments", "submit", "sdk"],
-  "description": "Submit stablecoin businesses and products to the stablecoin.hot directory using an API token. Homepage: https://stablecoin.hot - Source: https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot",
+  "description": "Submit stablecoin businesses and products to the stablecoin.hot directory using an API token. Homepage: https://stablecoin.hot - Source: https://github.com/payzum-hq/stablecoin-hot-sdks",
   "version": "0.1.0",
   "releasenote": "Initial release.",
   "classPath": "src",
-  "url": "https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot",
+  "url": "https://stablecoin.hot",
   "contributors": ["stablecoinhot"],
   "dependencies": {}
 }

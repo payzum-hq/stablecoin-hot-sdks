@@ -3,7 +3,7 @@
 Submit stablecoin businesses and products to the [stablecoin.hot](https://stablecoin.hot) directory with an API token. No browser, no Turnstile.
 
 - Homepage: https://stablecoin.hot
-- Source: https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot
+- Source: https://github.com/payzum-hq/stablecoin-hot-sdks · https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot
 - Token portal: https://stablecoin.hot/developers/
 
 ## Install

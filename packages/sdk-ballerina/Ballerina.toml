@@ -6,5 +6,5 @@ distribution = "2201.12.12"
 authors = ["stablecoin.hot"]
 keywords = ["stablecoin", "directory", "payments", "submit", "sdk"]
 homepage = "https://stablecoin.hot"
-repository = "https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot"
+repository = "https://github.com/payzum-hq/stablecoin-hot-sdks"
 license = ["MIT"]

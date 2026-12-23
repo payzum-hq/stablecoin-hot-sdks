@@ -19,9 +19,9 @@ classifiers = [
 
 [project.urls]
 Homepage = "https://stablecoin.hot"
-Repository = "https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot"
-Source = "https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot/-/tree/master/packages/sdk-python"
-Issues = "https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot/-/issues"
+Repository = "https://github.com/payzum-hq/stablecoin-hot-sdks"
+Source = "https://github.com/payzum-hq/stablecoin-hot-sdks/tree/main/packages/sdk-python"
+Issues = "https://github.com/payzum-hq/stablecoin-hot-sdks/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]

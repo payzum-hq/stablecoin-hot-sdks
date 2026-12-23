@@ -7,7 +7,7 @@ version = "0.1.0-1"
 -- "stablecoin.hot/", so module paths below are relative to the repo root.
 -- Create the tag sdk-lua-v0.1.0 before running `luarocks upload`.
 source = {
-  url = "git+https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot.git",
+  url = "git+https://github.com/payzum-hq/stablecoin-hot-sdks.git",
   tag = "sdk-lua-v0.1.0",
 }
 
@@ -18,7 +18,7 @@ description = {
     Create an API token at https://stablecoin.hot/developers/.
   ]],
   homepage = "https://stablecoin.hot",
-  issues_url = "https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot/-/issues",
+  issues_url = "https://github.com/payzum-hq/stablecoin-hot-sdks/issues",
   license = "MIT",
 }
 

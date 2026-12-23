@@ -3,10 +3,10 @@ version = "0.1.0"
 description = "Submit stablecoin businesses and products to the stablecoin.hot directory using an API token."
 licences = ["MIT"]
 target = "erlang"
-repository = { type = "custom", url = "https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot" }
+repository = { type = "github", user = "payzum-hq", repo = "stablecoin-hot-sdks" }
 links = [
   { title = "Homepage", href = "https://stablecoin.hot" },
-  { title = "GitLab", href = "https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot" },
+  { title = "GitHub", href = "https://github.com/payzum-hq/stablecoin-hot-sdks" },
 ]
 
 [dependencies]

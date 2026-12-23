@@ -8,4 +8,4 @@
 (define pkg-authors '("stablecoin.hot"))
 (define license 'MIT)
 (define pkg-homepage "https://stablecoin.hot")
-(define repository "https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot")
+(define repository "https://github.com/payzum-hq/stablecoin-hot-sdks")

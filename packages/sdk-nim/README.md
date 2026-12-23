@@ -4,7 +4,7 @@ Nim SDK for submitting listings to [stablecoin.hot](https://stablecoin.hot) usin
 an API token created at https://stablecoin.hot/developers/.
 
 - Homepage: https://stablecoin.hot
-- Source: https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot
+- Source: https://github.com/payzum-hq/stablecoin-hot-sdks · https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot
 - Nimble: https://nimble.directory/pkg/stablecoin_hot_submit
 
 ## Install

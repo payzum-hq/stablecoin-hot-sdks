@@ -43,7 +43,7 @@ Create a token after signing in with Google at https://stablecoin.hot/developers
 All packages link back to:
 
 - Homepage: https://stablecoin.hot
-- Source: https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot
+- Source: https://github.com/payzum-hq/stablecoin-hot-sdks (mirror: https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot)
 
 ## Shared behavior
 

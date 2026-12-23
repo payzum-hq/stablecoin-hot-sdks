@@ -4,9 +4,9 @@ Swift Package for submitting listings to [stablecoin.hot](https://stablecoin.hot
 using an API token created at https://stablecoin.hot/developers/.
 
 - Homepage: https://stablecoin.hot
-- Source: https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot
-- Swift Package Index: not listed yet — the index requires a publicly readable
-  repository; `.spi.yml` and the root `Package.swift` are ready for submission.
+- Source: https://github.com/payzum-hq/stablecoin-hot-sdks · https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot
+- Swift Package Index: ready to submit from the public GitHub repository
+  (`.spi.yml` and the root `Package.swift` are in place).
 
 ## Install
 

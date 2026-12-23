@@ -6,7 +6,7 @@
   "homepage": "https://stablecoin.hot",
   "repository": {
     "type": "git",
-    "url": "https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot.git"
+    "url": "https://github.com/payzum-hq/stablecoin-hot-sdks.git"
   },
   "targetType": "library",
   "sourcePaths": ["source"],

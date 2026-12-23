@@ -15,8 +15,8 @@
   },
   "homepage": "https://stablecoin.hot",
   "support": {
-    "source": "https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot",
-    "issues": "https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot/-/issues"
+    "source": "https://github.com/payzum-hq/stablecoin-hot-sdks",
+    "issues": "https://github.com/payzum-hq/stablecoin-hot-sdks/issues"
   },
   "keywords": ["stablecoin", "directory", "submit", "payments", "sdk"]
 }

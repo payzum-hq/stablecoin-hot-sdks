@@ -5,14 +5,14 @@ Ada client for POST https://stablecoin.hot/api/v1/submit with
 `Authorization: Bearer <token>`. HTTPS goes through the system curl executable.
 
 - Homepage: https://stablecoin.hot
-- Source: https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot
+- Source: https://github.com/payzum-hq/stablecoin-hot-sdks
 """
 version = "0.1.0"
 authors = ["stablecoin.hot"]
 maintainers = ["stablecoin.hot <support@stablecoin.hot>"]
 maintainers-logins = ["stablecoinhot"]
 licenses = "MIT"
-website = "https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot"
+website = "https://github.com/payzum-hq/stablecoin-hot-sdks"
 tags = ["stablecoin", "directory", "payments", "submit", "sdk"]
 project-files = ["stablecoin_hot_submit.gpr"]
 

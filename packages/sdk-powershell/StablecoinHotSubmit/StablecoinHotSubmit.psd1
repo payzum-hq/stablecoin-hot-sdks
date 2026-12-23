@@ -16,7 +16,7 @@
             Tags         = @('stablecoin', 'directory', 'payments', 'submit', 'sdk')
             ProjectUri   = 'https://stablecoin.hot'
             LicenseUri   = 'https://opensource.org/licenses/MIT'
-            ReleaseNotes = 'https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot'
+            ReleaseNotes = 'https://github.com/payzum-hq/stablecoin-hot-sdks'
         }
     }
 }

@@ -7,7 +7,7 @@ Description: Submit stablecoin businesses and products to the 'stablecoin.hot'
     directory using an API token created at <https://stablecoin.hot/developers/>.
 License: MIT + file LICENSE
 URL: https://stablecoin.hot
-BugReports: https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot/-/issues
+BugReports: https://github.com/payzum-hq/stablecoin-hot-sdks/issues
 Encoding: UTF-8
 Imports:
     curl,

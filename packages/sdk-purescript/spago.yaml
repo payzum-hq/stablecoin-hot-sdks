@@ -5,7 +5,7 @@ package:
     version: 0.1.0
     license: MIT
     location:
-      gitUrl: https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot.git
+      gitUrl: https://github.com/payzum-hq/stablecoin-hot-sdks.git
       subdir: packages/sdk-purescript
   build:
     strict: true

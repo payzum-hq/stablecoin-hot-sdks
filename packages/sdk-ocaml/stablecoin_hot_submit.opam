@@ -10,9 +10,9 @@ maintainer: ["stablecoin.hot <support@stablecoin.hot>"]
 authors: ["stablecoin.hot"]
 license: "MIT"
 homepage: "https://stablecoin.hot"
-doc: "https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot/-/tree/main/packages/sdk-ocaml"
-bug-reports: "https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot/-/issues"
-dev-repo: "git+https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot.git"
+doc: "https://github.com/payzum-hq/stablecoin-hot-sdks/tree/main/packages/sdk-ocaml"
+bug-reports: "https://github.com/payzum-hq/stablecoin-hot-sdks/issues"
+dev-repo: "git+https://github.com/payzum-hq/stablecoin-hot-sdks.git"
 build: [
   ["dune" "subst"] {dev}
   ["dune" "build" "-p" name "-j" jobs]

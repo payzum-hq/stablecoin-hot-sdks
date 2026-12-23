@@ -4,13 +4,13 @@ Go SDK for submitting listings to [stablecoin.hot](https://stablecoin.hot) with
 an API token. No browser or Turnstile required.
 
 - Homepage: https://stablecoin.hot
-- Source: https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot
+- Source: https://github.com/payzum-hq/stablecoin-hot-sdks · https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot
 - Token portal: https://stablecoin.hot/developers/
 
 ## Install
 
 ```bash
-go get gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot/packages/sdk-go
+go get github.com/payzum-hq/stablecoin-hot-sdks/packages/sdk-go
 ```
 
 ## Usage
@@ -23,7 +23,7 @@ import (
 	"fmt"
 	"os"
 
-	stablecoinhot "gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot/packages/sdk-go"
+	stablecoinhot "github.com/payzum-hq/stablecoin-hot-sdks/packages/sdk-go"
 )
 
 func main() {

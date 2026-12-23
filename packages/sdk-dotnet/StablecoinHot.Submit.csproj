@@ -9,7 +9,7 @@
     <Authors>stablecoin.hot</Authors>
     <Description>Submit stablecoin businesses and products to the stablecoin.hot directory using an API token.</Description>
     <PackageProjectUrl>https://stablecoin.hot</PackageProjectUrl>
-    <RepositoryUrl>https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot</RepositoryUrl>
+    <RepositoryUrl>https://github.com/payzum-hq/stablecoin-hot-sdks</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageReadmeFile>README.md</PackageReadmeFile>

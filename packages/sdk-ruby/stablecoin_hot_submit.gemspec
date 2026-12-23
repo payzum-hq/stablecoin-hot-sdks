@@ -14,9 +14,9 @@ Gem::Specification.new do |spec|
   spec.homepage = 'https://stablecoin.hot'
   spec.metadata = {
     'homepage_uri' => 'https://stablecoin.hot',
-    'source_code_uri' => 'https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot',
-    'changelog_uri' => 'https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot/-/tree/master/packages/sdk-ruby',
-    'bug_tracker_uri' => 'https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot/-/issues',
+    'source_code_uri' => 'https://github.com/payzum-hq/stablecoin-hot-sdks',
+    'changelog_uri' => 'https://github.com/payzum-hq/stablecoin-hot-sdks/tree/main/packages/sdk-ruby',
+    'bug_tracker_uri' => 'https://github.com/payzum-hq/stablecoin-hot-sdks/issues',
     'rubygems_mfa_required' => 'true'
   }
   spec.license = 'MIT'
