@@ -1,0 +1,43 @@
+{
+  "name": "stablecoin-hot-submit",
+  "version": "0.1.0",
+  "description": "Submit stablecoin businesses and products to the stablecoin.hot directory using an API token.",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test.mjs"
+  },
+  "homepage": "https://stablecoin.hot",
+  "repository": {
+    "type": "git",
+    "url": "https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot.git",
+    "directory": "packages/sdk-js"
+  },
+  "bugs": {
+    "url": "https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot/-/issues"
+  },
+  "keywords": [
+    "stablecoin",
+    "directory",
+    "submit",
+    "payments",
+    "sdk"
+  ],
+  "license": "MIT"
+}

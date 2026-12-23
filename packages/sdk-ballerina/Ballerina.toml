@@ -1,0 +1,10 @@
+[package]
+org = "stablecoin"
+name = "hot_submit"
+version = "0.1.0"
+distribution = "2201.12.12"
+authors = ["stablecoin.hot"]
+keywords = ["stablecoin", "directory", "payments", "submit", "sdk"]
+homepage = "https://stablecoin.hot"
+repository = "https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot"
+license = ["MIT"]

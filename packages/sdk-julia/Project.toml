@@ -1,0 +1,22 @@
+name = "StablecoinHotSubmit"
+uuid = "8a5f7a4e-6f3c-4e6d-9d61-7a3c2f1b9e42"
+authors = ["stablecoin.hot <support@stablecoin.hot>"]
+version = "0.1.0"
+
+[deps]
+Downloads = "f43a241f-c20a-4ad4-852c-f6b1247861c6"
+JSON = "682c06a0-de6a-54ab-a142-c8b1cf79cde6"
+
+[compat]
+Downloads = "1"
+JSON = "0.21"
+Sockets = "1"
+Test = "1"
+julia = "1.9"
+
+[extras]
+Sockets = "6462fe0b-24de-5631-8697-dd941f90decc"
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Sockets", "Test"]

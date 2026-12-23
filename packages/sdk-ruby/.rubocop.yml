@@ -1,0 +1,9 @@
+AllCops:
+  TargetRubyVersion: 3.0
+  NewCops: enable
+  SuggestExtensions: false
+Layout/LineLength:
+  Max: 120
+# Test helpers (inline HTTP server, table-driven validation) trade size for readability.
+Metrics:
+  Exclude: ["test/**/*"]

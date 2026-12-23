@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <PackageId>StablecoinHot.Submit</PackageId>
+    <Version>0.1.0</Version>
+    <Authors>stablecoin.hot</Authors>
+    <Description>Submit stablecoin businesses and products to the stablecoin.hot directory using an API token.</Description>
+    <PackageProjectUrl>https://stablecoin.hot</PackageProjectUrl>
+    <RepositoryUrl>https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="tests/**" />
+    <None Remove="tests/**" />
+    <None Include="README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+</Project>

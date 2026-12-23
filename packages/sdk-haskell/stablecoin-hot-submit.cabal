@@ -1,0 +1,52 @@
+cabal-version:      2.4
+name:               stablecoin-hot-submit
+version:            0.1.0.0
+synopsis:           Submit listings to the stablecoin.hot directory
+description:
+  Client for POST https://stablecoin.hot/api/v1/submit using an API token
+  created at https://stablecoin.hot/developers/.
+  Source: https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot
+homepage:           https://stablecoin.hot
+bug-reports:        https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot/-/issues
+license:            MIT
+license-file:       LICENSE
+author:             stablecoin.hot
+maintainer:         support@stablecoin.hot
+category:           Web
+build-type:         Simple
+extra-doc-files:    README.md
+tested-with:        GHC ==9.6.7
+
+source-repository head
+  type:     git
+  location: https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot.git
+  subdir:   packages/sdk-haskell
+
+library
+  exposed-modules:  StablecoinHotSubmit
+  hs-source-dirs:   src
+  build-depends:
+      base >=4.15 && <5
+    , aeson >=2.0 && <2.3
+    , bytestring >=0.10 && <0.13
+    , http-client >=0.7 && <0.8
+    , http-types >=0.12 && <0.13
+    , text >=1.2 && <2.2
+  default-language: Haskell2010
+  ghc-options:      -Wall
+
+test-suite stablecoin-hot-submit-test
+  type:             exitcode-stdio-1.0
+  hs-source-dirs:   test
+  main-is:          Main.hs
+  build-depends:
+      base >=4.15 && <5
+    , aeson >=2.0 && <2.3
+    , bytestring >=0.10 && <0.13
+    , http-client >=0.7 && <0.8
+    , http-client-tls >=0.4 && <0.5
+    , network >=3.1 && <3.3
+    , stablecoin-hot-submit
+    , text >=1.2 && <2.2
+  default-language: Haskell2010
+  ghc-options:      -Wall -threaded

@@ -1,0 +1,6 @@
+lib/Stablecoin/Hot/Submit.pm
+LICENSE
+Makefile.PL
+MANIFEST			This list of files
+README.md
+t/01-submit.t

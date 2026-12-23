@@ -1,0 +1,30 @@
+opam-version: "2.0"
+name: "stablecoin_hot_submit"
+version: "0.1.0"
+synopsis: "Submit listings to the stablecoin.hot directory"
+description: """
+Client for POST https://stablecoin.hot/api/v1/submit using an API token
+created at https://stablecoin.hot/developers/.
+"""
+maintainer: ["stablecoin.hot <support@stablecoin.hot>"]
+authors: ["stablecoin.hot"]
+license: "MIT"
+homepage: "https://stablecoin.hot"
+doc: "https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot/-/tree/main/packages/sdk-ocaml"
+bug-reports: "https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot/-/issues"
+dev-repo: "git+https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot.git"
+build: [
+  ["dune" "subst"] {dev}
+  ["dune" "build" "-p" name "-j" jobs]
+  ["dune" "runtest" "-p" name "-j" jobs] {with-test}
+]
+depends: [
+  "ocaml" {>= "4.14"}
+  "dune" {>= "3.0"}
+  "cohttp-lwt-unix" {>= "6.0" & < "7.0"}
+  "tls-lwt" {>= "1.0"}
+  "ca-certs" {>= "1.0"}
+  "uri" {>= "4.0"}
+  "yojson" {>= "2.0" & < "4.0"}
+  "lwt" {>= "5.6"}
+]

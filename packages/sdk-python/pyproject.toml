@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stablecoin-hot-submit"
+version = "0.1.0"
+description = "Submit stablecoin businesses and products to the stablecoin.hot directory using an API token."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "stablecoin.hot" }]
+keywords = ["stablecoin", "directory", "submit", "payments", "sdk"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://stablecoin.hot"
+Repository = "https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot"
+Source = "https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot/-/tree/master/packages/sdk-python"
+Issues = "https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot/-/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+stablecoin_hot_submit = ["py.typed"]

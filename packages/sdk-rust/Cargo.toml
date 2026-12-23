@@ -1,0 +1,16 @@
+[package]
+name = "stablecoin-hot-submit"
+version = "0.1.0"
+edition = "2021"
+description = "Submit stablecoin businesses and products to the stablecoin.hot directory using an API token."
+homepage = "https://stablecoin.hot"
+repository = "https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot"
+license = "MIT"
+readme = "README.md"
+keywords = ["stablecoin", "directory", "submit", "payments", "sdk"]
+categories = ["api-bindings", "web-programming::http-client"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+ureq = "2"

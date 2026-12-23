@@ -1,0 +1,20 @@
+name: stablecoin_hot_submit
+description: Submit stablecoin businesses and products to the stablecoin.hot directory using an API token.
+version: 0.1.0
+homepage: https://stablecoin.hot
+repository: https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot
+issue_tracker: https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot/-/issues
+topics:
+  - stablecoin
+  - directory
+  - payments
+  - submit
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  http: ^1.2.0
+
+dev_dependencies:
+  test: ^1.25.0

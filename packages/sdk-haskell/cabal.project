@@ -1,0 +1,12 @@
+packages: .
+
+-- The library itself does not depend on a TLS stack; the test suite (and most
+-- consumers) use http-client-tls. Require the maintained crypton TLS stack at
+-- releases that fix HSEC-2026-0008, HSEC-2026-0016 and HSEC-2026-0019, and
+-- rule out the deprecated x509/tls-1.x stack the solver could fall back to.
+-- process >=1.6.23 fixes HSEC-2024-0003 (Windows argument injection).
+constraints:
+    http-client-tls >=0.4
+  , crypton-x509 >=1.11.1
+  , crypton-x509-validation >=1.10.2
+  , process >=1.6.23

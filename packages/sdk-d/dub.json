@@ -1,0 +1,14 @@
+{
+  "name": "stablecoin-hot-submit",
+  "description": "Submit stablecoin businesses and products to the stablecoin.hot directory using an API token.",
+  "authors": ["stablecoin.hot"],
+  "license": "MIT",
+  "homepage": "https://stablecoin.hot",
+  "repository": {
+    "type": "git",
+    "url": "https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot.git"
+  },
+  "targetType": "library",
+  "sourcePaths": ["source"],
+  "importPaths": ["source"]
+}

@@ -1,0 +1,11 @@
+{application, stablecoin_hot_submit_erl,
+ [{description, "Submit stablecoin businesses and products to the stablecoin.hot directory using an API token."},
+  {vsn, "0.1.0"},
+  {registered, []},
+  {applications, [kernel, stdlib, inets, ssl, public_key]},
+  {env, []},
+  {modules, []},
+  {licenses, ["MIT"]},
+  {links, [{"Homepage", "https://stablecoin.hot"},
+           {"GitLab", "https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot"}]}
+ ]}.

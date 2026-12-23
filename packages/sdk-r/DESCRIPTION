@@ -1,0 +1,17 @@
+Package: stablecoinhot
+Type: Package
+Title: Submit Listings to the 'stablecoin.hot' Directory
+Version: 0.1.0
+Authors@R: person("stablecoin.hot", email = "support@stablecoin.hot", role = c("aut", "cre"))
+Description: Submit stablecoin businesses and products to the 'stablecoin.hot'
+    directory using an API token created at <https://stablecoin.hot/developers/>.
+License: MIT + file LICENSE
+URL: https://stablecoin.hot
+BugReports: https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot/-/issues
+Encoding: UTF-8
+Imports:
+    curl,
+    jsonlite
+Suggests:
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3

@@ -1,0 +1,22 @@
+{
+  "name": "stablecoin-hot/submit-sdk",
+  "description": "Submit stablecoin businesses and products to the stablecoin.hot directory using an API token.",
+  "type": "library",
+  "license": "MIT",
+  "require": {
+    "php": ">=8.1",
+    "ext-curl": "*",
+    "ext-json": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "StablecoinHot\\Submit\\": "src/"
+    }
+  },
+  "homepage": "https://stablecoin.hot",
+  "support": {
+    "source": "https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot",
+    "issues": "https://gitlab008.coinradar.co/saas-landing-pages/stablecoin.hot/-/issues"
+  },
+  "keywords": ["stablecoin", "directory", "submit", "payments", "sdk"]
+}

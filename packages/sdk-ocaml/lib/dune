@@ -1,0 +1,4 @@
+(library
+ (public_name stablecoin_hot_submit)
+ (name stablecoin_hot_submit)
+ (libraries cohttp cohttp-lwt cohttp-lwt-unix tls-lwt ca-certs uri yojson lwt lwt.unix))
