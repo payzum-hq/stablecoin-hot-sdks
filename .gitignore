@@ -10,3 +10,12 @@ packages/*/.gradle/
 packages/*/.kotlin/
 packages/*/obj/
 packages/*/bin/
+packages/*/elm-stuff/
+packages/*/.dart_tool/
+packages/*/target/
+packages/*/.gradle/
+packages/*/.kotlin/
+packages/*/obj/
+packages/*/bin/
+packages/*/_build/
+packages/*/dist-newstyle/

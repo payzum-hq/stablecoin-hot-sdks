@@ -5,8 +5,8 @@ package:
     version: 0.1.0
     license: MIT
     location:
-      gitUrl: https://github.com/payzum-hq/stablecoin-hot-sdks.git
-      subdir: packages/sdk-purescript
+      githubOwner: payzum-hq
+      githubRepo: purescript-stablecoin-hot-submit
   build:
     strict: true
     pedanticPackages: true

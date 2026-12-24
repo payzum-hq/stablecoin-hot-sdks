@@ -55,7 +55,7 @@ publishing {
                     connection.set("scm:git:https://github.com/payzum-hq/stablecoin-hot-sdks.git")
                 }
                 issueManagement {
-                    system.set("GitLab")
+                    system.set("GitHub")
                     url.set("https://github.com/payzum-hq/stablecoin-hot-sdks/issues")
                 }
             }

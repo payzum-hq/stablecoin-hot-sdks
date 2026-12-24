@@ -16,6 +16,14 @@
       <url>https://opensource.org/licenses/MIT</url>
     </license>
   </licenses>
+  <developers>
+    <developer>
+      <id>stablecoin-hot</id>
+      <name>stablecoin.hot</name>
+      <organization>stablecoin.hot</organization>
+      <organizationUrl>https://stablecoin.hot</organizationUrl>
+    </developer>
+  </developers>
   <scm>
     <url>https://github.com/payzum-hq/stablecoin-hot-sdks</url>
     <connection>scm:git:https://github.com/payzum-hq/stablecoin-hot-sdks.git</connection>
