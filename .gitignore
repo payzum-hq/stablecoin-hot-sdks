@@ -1,0 +1,12 @@
+# build artifacts
+packages/*/output/
+packages/*/.spago/
+packages/*/spago.lock
+packages/*/target/
+packages/*/build/
+packages/*/_build/
+packages/*/dist-newstyle/
+packages/*/.gradle/
+packages/*/.kotlin/
+packages/*/obj/
+packages/*/bin/
